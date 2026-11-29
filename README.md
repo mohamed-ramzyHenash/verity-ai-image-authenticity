@@ -171,7 +171,7 @@ verity-ai-image-authenticity/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/verity-ai-image-authenticity.git
+git clone https://github.com/mohamed-ramzyHenash/verity-ai-image-authenticity.git
 
 cd verity-ai-image-authenticity
 ```
